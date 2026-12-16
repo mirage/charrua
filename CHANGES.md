@@ -1,3 +1,7 @@
+### v3.3.0 (2026-12-16)
+
+* use string instead of cstruct (#160 @hannesm)
+
 ### v3.2.1 (2026-09-11)
 
 * dhcp-client: Use DHCPOFFER server-id if available when replying to an
